@@ -1,0 +1,32 @@
+# 阿里云区域
+region = "cn-beijing"
+
+# 资源名称前缀
+name = "poc-devops"
+
+# VPC CIDR
+vpc_cidr = "10.10.0.0/16"
+
+# vSwitch CIDR 列表（最多3个）
+vswitch_cidrs = ["10.10.1.0/24", "10.10.2.0/24", "10.10.3.0/24"]
+
+# 入站 IP 白名单
+inbound_allowlist = ["203.0.113.10/32", "198.51.100.0/24"]
+
+# ALB SSL 证书 ID（必需）
+alb_certificate_id = "your_certificate_id_here"
+
+# 应用端口
+app_port = 8080
+
+# MySQL 端口
+mysql_port = 3306
+
+# 出站域名配置
+bootstrap_repo_domain = "example.com"
+daily_call_domain     = "secureweb.com"
+
+# 实例规格
+app_instance_type   = "ecs.c6.large"
+mysql_instance_type = "ecs.c6.large"
+
